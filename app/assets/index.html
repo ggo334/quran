@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f5132">
+<title>Al-Qur'an Offline</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-ar">القرآن الكريم</div>
+    <div class="brand-id">Al-Qur'an Offline · 114 Surah · 6.236 Ayat</div>
+  </div>
+  <button id="btn-home" class="icon-btn" title="Daftar surah">☰</button>
+</header>
+
+<main id="app">
+  <section id="view-home" class="view">
+    <div id="last-card" class="last-card hidden"></div>
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="Cari nama surah / arti / teks Arab…" autocomplete="off">
+    </div>
+    <div id="surah-list" class="surah-list"></div>
+    <div id="search-hits" class="search-hits"></div>
+  </section>
+
+  <section id="view-surah" class="view hidden">
+    <div class="surah-head card">
+      <button id="btn-back" class="back-btn">← Kembali</button>
+      <div id="surah-title-ar" class="title-ar"></div>
+      <div id="surah-title-id" class="title-id"></div>
+      <div id="surah-meta" class="title-meta"></div>
+      <div id="basmala" class="basmala"></div>
+      <div class="size-row">
+        <label>Ukuran teks</label>
+        <button id="font-minus" class="mini-btn">A−</button>
+        <button id="font-plus" class="mini-btn">A+</button>
+      </div>
+    </div>
+    <div id="verses" class="verses"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  Teks Arab: Tanzil Project (Utsmani, CC BY 3.0) · berkas dibundel lokal, tanpa internet
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
